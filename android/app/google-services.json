@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "844987737968",
+    "project_id": "memorymatch-tekber",
+    "storage_bucket": "memorymatch-tekber.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844987737968:android:86700855851615065a11b5",
+        "android_client_info": {
+          "package_name": "com.example.memorymatchgame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh6ntctvotLDk-Q8RKhOilqcd1d-1b60o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
